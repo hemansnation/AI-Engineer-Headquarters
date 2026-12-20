@@ -41,6 +41,10 @@ You can customize the learning sessions according to your time availability.
 
 </p>
 
+## AI System Design 101
+
+[AI System Design 101](ai-system-design-101/README.md) is 203 short pages that explain how AI systems are designed, from the first LLM call to an agent in production.
+
 ## the path
 
 0. Prep
@@ -53,4 +57,5 @@ You can customize the learning sessions according to your time availability.
 7. Launch Your career as an AI Expert
 8. Bonus - Masterclasses to stay ahead
 8. Bonus
+9. [AI System Design 101](ai-system-design-101/README.md)
 
